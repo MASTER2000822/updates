@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=3.0.81
+version=3.0.82
 min=3.0.10
 file=LamborGhini.exe
-sha256=90caf0abbccb8d34e504646783531e3241aa70506abdcab438e8e161fe4d22ac
-size=31993585
+sha256=eeef4fd39a686231c41cd40430f8ea78af68fad1a7e1eb77c09f76af666de788
+size=31996716
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -41,6 +41,8 @@ retired=31971978:ccca3ce6988f55af1277134136423031f11e5dcf6e4842d1df7a80805b7b336
 retired=31971609:efe45d4a07bc3093262c74ce636c095fd2ce60d3ec9189e99d4e24dc55e3d982
 retired=31989576:f244df3448375da118febd9b09e430a28b2c9ef27f0a001efed2f301f9a81079
 retired=31990637:b551cc84e09f6df064cb83f53c570338ac43c39d63eed0f6af72d6c68abb496c
+retired=31993585:90caf0abbccb8d34e504646783531e3241aa70506abdcab438e8e161fe4d22ac
+note=Fixed some bugs in Cleaning section.
 note=Unlock Graphics & FPS now sets every related setting
 note=Fixed the app menu not responding
 note=Fixed the Unlock Graphics & FPS window not responding
