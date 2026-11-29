@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=3.0.84
+version=3.0.85
 min=3.0.10
 file=LamborGhini.exe
-sha256=472a83668d6cc04436b9f211ad941aaa1261e521c0c56cb31416b287083b16a9
-size=32178143
+sha256=93240c702600297fbf53c8345ab9ec58c09da033a901d6b54d7dbf96534a64dc
+size=32175097
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -44,6 +44,9 @@ retired=31990637:b551cc84e09f6df064cb83f53c570338ac43c39d63eed0f6af72d6c68abb496
 retired=31993585:90caf0abbccb8d34e504646783531e3241aa70506abdcab438e8e161fe4d22ac
 retired=31996716:eeef4fd39a686231c41cd40430f8ea78af68fad1a7e1eb77c09f76af666de788
 retired=32174470:40447d5871d1fa9e9548bfbf1ecc4d1d3d3e0212f3030d4623f8e6687a70c628
+retired=32178143:472a83668d6cc04436b9f211ad941aaa1261e521c0c56cb31416b287083b16a9
+note=TAC Optimise window redesigned with cleaner layout.
+note=Fixed the overlapping tooltip and the PUBG-only menu row.
 note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
