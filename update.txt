@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=3.0.103
+version=3.0.104
 min=3.0.10
 file=LamborGhini.exe
-sha256=c4bdb204a60d4ea69651a216d8af94ffda77515ccf65a81ee06d35c8139780dc
-size=33464217
+sha256=8938e602741cbbd5aa7a210c51126bf0f4f38b8fb967c092cc47eb530627b0ca
+size=33480696
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -59,6 +59,8 @@ retired=33431062:a4ea57efe035c5ddbf8dfb00cb345c73c4e2e8f53743eca674fd2112149a7ea
 retired=33439998:83550f895135dde0bc41fb0a05eba98bf2e1f3687d68c58f8983f8405910f976
 retired=33450258:7912ec65d9f87a74d6e38f4dfdba36aa95dbe2f8a20c64adf57c8a0a1ef7a9f9
 retired=33458303:74647a80e51a078eedae9c45431f24a6028ce87c35867e3b72e8c0367bbc262d
+retired=33464217:c4bdb204a60d4ea69651a216d8af94ffda77515ccf65a81ee06d35c8139780dc
+note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
