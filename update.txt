@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=3.0.106
+version=3.0.107
 min=3.0.10
 file=LamborGhini.exe
-sha256=656f2426d652b4bb26bcc4f16efcf9198ae93362565f0897373fd975871aa1db
-size=33465065
+sha256=a89f7f6c1daadcfc53e564ac554d7c410881e3286c68ae6bb4d8328d246ba02b
+size=33478587
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -62,6 +62,12 @@ retired=33458303:74647a80e51a078eedae9c45431f24a6028ce87c35867e3b72e8c0367bbc262
 retired=33464217:c4bdb204a60d4ea69651a216d8af94ffda77515ccf65a81ee06d35c8139780dc
 retired=33480696:8938e602741cbbd5aa7a210c51126bf0f4f38b8fb967c092cc47eb530627b0ca
 retired=33522763:ced3c40bdf19fbb5228db4a6db6dce03b12082c81209f8eb4a5ef9e6b750ed97
+retired=33465065:656f2426d652b4bb26bcc4f16efcf9198ae93362565f0897373fd975871aa1db
+note=Resolved various bugs throughout the app.
+note=Improved the layout and readability of the Cleaning section.
+note=Fixed game window detection for the FPS overlay.
+note=Added Optimise for supported PUBG MOBILE versions on GameLoop TAC.
+note=Fixed several issues in the Network section.
 note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
 note=Fixed some bugs in Cleaning section.
