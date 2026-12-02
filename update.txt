@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=3.0.109
+version=3.0.112
 min=3.0.10
 file=LamborGhini.exe
-sha256=8854b8a6c8da853ccd18ee5699ccf870539773e580cda5306717df768f4e3e5f
-size=33558356
+sha256=42e7db08018431a609b3937b224bce3c16f68fd6bcebe5216a20ddb98cec7658
+size=33652636
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -64,6 +64,17 @@ retired=33480696:8938e602741cbbd5aa7a210c51126bf0f4f38b8fb967c092cc47eb530627b0c
 retired=33522763:ced3c40bdf19fbb5228db4a6db6dce03b12082c81209f8eb4a5ef9e6b750ed97
 retired=33465065:656f2426d652b4bb26bcc4f16efcf9198ae93362565f0897373fd975871aa1db
 retired=33478587:a89f7f6c1daadcfc53e564ac554d7c410881e3286c68ae6bb4d8328d246ba02b
+retired=33558356:8854b8a6c8da853ccd18ee5699ccf870539773e580cda5306717df768f4e3e5f
+note=Cleaning now asks two disks: tick Primary drive for the volume Windows boots from, Secondary drive for every other fixed disk. Either, or both.
+note=A new Large files category walks the disks you ticked and lists every file over the size you set - 50 MB to 2 GB, one click to change it.
+note=Cleaner is now a console: an instrument bar with the disk switches up top, a category rail down the left, and the files in a table with size and safety columns. Totals stay in a strip at the bottom.
+note=Junk detection is wider: every Chromium browser and Firefox separately, the Recycle Bin per disk, Discord, Slack, Teams, Spotify, Steam, Epic, Battle.net, Adobe, Office, OneDrive and Store app caches.
+note=Rows now say how many files they are made of, and long paths keep their drive and their file name instead of being cut off at the end.
+note=Diagnosis and Setup is rebuilt as three columns of cards, with the check verdicts and rerun in the header and every switch grouped with what it changes.
+note=Executables is now a package manager console: health metrics up top, a search and filter toolbar, and a scannable table of installed programs.
+note=Switch to the compact grid when you want covers, and open any row for a slide-over details panel with copyable package ID and build actions.
+note=Installed app icons now try several sizes and repair transparent or monochrome resources. Apps that are only in the catalogue load their icons from the internet and keep a local copy.
+note=THIS PC now shows the real Windows edition - Home, Pro, Enterprise, LTSC or Server - with the release version and full build revision, so upgraded Windows 11 machines no longer display an old Windows 10 label.
 note=Cleaning now asks two disks: tick Primary drive for the volume Windows boots from, Secondary drive for every other fixed disk. Either, or both.
 note=A new Large files category walks the disks you ticked and lists every file over the size you set - 50 MB to 2 GB, one click to change it.
 note=Cleaner is now a console: an instrument bar with the disk switches up top, a category rail down the left, and the files in a table with size and safety columns. Totals stay in a strip at the bottom.
