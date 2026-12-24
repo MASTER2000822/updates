@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=4.1
+version=4.2
 min=3.0.10
 file=LamborGhini.exe
-sha256=92216193ab7b60a918d4e8c38e1302b3b4fc486f22dfa304ce565c743bb9577b
-size=40224072
+sha256=4491d45d24aa6148a2767284d489129659c582bb1c9770f430a5dcf2d2f0480f
+size=43502755
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -69,6 +69,11 @@ retired=33652636:42e7db08018431a609b3937b224bce3c16f68fd6bcebe5216a20ddb98cec765
 retired=35399318:cd05d9f485bdfddfcb91d89bfc34f7e69853b15d2c68b2cc8e462b05de1d799c
 retired=35400732:eaa9cf8eac33e0bea9b2618d7616a55e653dc90e2338b6dbfe55860b3c822646
 retired=40157515:1736fa7122e71e21adf1ba75ca5ce47f39b36b35c5bb2a1f950e021fa97785b4
+retired=40224072:92216193ab7b60a918d4e8c38e1302b3b4fc486f22dfa304ce565c743bb9577b
+note=What's New is a briefing card now: every highlight on a numbered step rail at the left, the page itself in a framed plate on the right, and a progress bar with a step count along the bottom.
+note=Tuning's Emulator tab no longer jumps or flashes while Connect or Reconnect runs. The button shows a spinner and a rolling label, then a soft ring when the job lands.
+note=The launcher's Finishing up checklist animates: each tick draws itself on, the rows slide in one after another and the rail fills as steps complete.
+note=The Up-scaling page is gone, along with the renderer layer it installed into TAC and its Picture Quality tab. The tool no longer writes into the emulator's renderer folder.
 note=Saved settings and backups moved into one encrypted store. Windows DPAPI locks them to your Windows account, so another account on the same PC cannot open them.
 note=The store sits under Program Files, in a folder named after your account SID - one folder per Windows account, created on first run. The tool asks for administrator on launch, which is what lets it write there.
 note=Small settings - UI state, engine originals, tuning originals, power plan and the last device - moved into the registry as encrypted values. They no longer show as readable text in Registry Editor.
