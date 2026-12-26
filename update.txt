@@ -1,10 +1,10 @@
 lamborgini-update 1
 
-version=4.3
+version=4.4
 min=3.0.10
 file=LamborGhini.exe
-sha256=c4e261a7c5794e8c14f4471686f149469f0583e107ca2cf6b2db0566cf3ca43b
-size=42084028
+sha256=fda608ddc65d111c494430e644d8e64a29229eed5cb1968565ffd2ef4150be14
+size=42081800
 retired=28755125:5353b973c9352fec138164fc14aafabdc30b93c7b43cf86c74ad35ff4c4e5d07
 retired=23557120:54fefd934c7731bdf69be3414820d37a75f5c771fd6a1eecaf131cce3b277fd0
 retired=23557120:55b25b74229579d8032bc75fff43ca449c701cbdb79137c37719746a3c15d067
@@ -71,6 +71,14 @@ retired=35400732:eaa9cf8eac33e0bea9b2618d7616a55e653dc90e2338b6dbfe55860b3c82264
 retired=40157515:1736fa7122e71e21adf1ba75ca5ce47f39b36b35c5bb2a1f950e021fa97785b4
 retired=40224072:92216193ab7b60a918d4e8c38e1302b3b4fc486f22dfa304ce565c743bb9577b
 retired=43502755:4491d45d24aa6148a2767284d489129659c582bb1c9770f430a5dcf2d2f0480f
+retired=42084028:c4e261a7c5794e8c14f4471686f149469f0583e107ca2cf6b2db0566cf3ca43b
+note=GO TO EXECUTABLES hands off to the workspace more quickly and cleanly, and now respects the Windows animation setting instead of forcing motion.
+note=Full Arabic support: the whole interface translates and shapes right-to-left, including dynamic numbers and captions, without cut-off letters.
+note=GO TO EXECUTABLES now opens the main window with a smooth doorway reveal: a gold ripple on the launcher card flows into the workspace.
+note=What's New is a briefing card now: every highlight on a numbered step rail at the left, the page itself in a framed plate on the right, and a progress bar with a step count along the bottom.
+note=Tuning's Emulator tab no longer jumps or flashes while Connect or Reconnect runs. The button shows a spinner and a rolling label, then a soft ring when the job lands.
+note=The launcher's Finishing up checklist animates: each tick draws itself on, the rows slide in one after another and the rail fills as steps complete.
+note=The Up-scaling page is gone, along with the renderer layer it installed into TAC and its Picture Quality tab. The tool no longer writes into the emulator's renderer folder.
 note=Full Arabic support: the whole interface translates and shapes right-to-left, including dynamic numbers and captions, without cut-off letters.
 note=GO TO EXECUTABLES now opens the main window with a smooth doorway reveal: a gold ripple on the launcher card flows into the workspace.
 note=What's New is a briefing card now: every highlight on a numbered step rail at the left, the page itself in a framed plate on the right, and a progress bar with a step count along the bottom.
